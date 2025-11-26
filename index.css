@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+  font-family: 'Red Hat Display', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  overflow-y: hidden;
+  background: linear-gradient(to bottom, hsl(245, 75%, 52%, 0.6), hsla(245, 75%, 52%, 0.2));
+}
+
+.card {
+  text-align: center;
+  max-width: 360px;
+  margin: auto;
+  padding: 0;
+  border-radius: 12px;
+  box-shadow: 3px 8px 10px hsla(224, 23%, 55%, 0.4);
+  background-color: hsl(225, 100%, 98%);
+}
+
+@media(max-width:480px) {
+  .card {
+    width: 94%;
+  }
+}
+
+.hero-image {
+  width: 100%;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.order-note {
+  padding: 0.8rem 1.5rem;
+}
+
+h2 {
+  font-weight: 800;
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.pricing-stats {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin: 1.2rem auto;
+  font-size: 0.9rem;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+}
+
+.change {
+  color: hsl(245, 75%, 52%);
+  font-size: 0.9rem;
+}
+
+.change:hover {
+  color: hsla(245, 75%, 52%, 0.6);
+  text-decoration: none;
+}
+
+.btns button {
+  font-family: 'Red Hat Display', sans-serif;
+  font-weight: 700;
+  margin: 0.4rem;
+  padding: 0.7rem;
+  width: 100%;
+  border: 0px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.proceed-btn {
+  color: hsl(225, 100%, 98%);
+  background-color: hsl(245, 75%, 52%);
+}
+
+.proceed-btn:hover {
+  background-color: hsla(245, 75%, 52%, 0.8);
+}
+
+.cancel-btn {
+  color: hsl(224, 23%, 55%);
+  background-color: hsl(225, 100%, 98%);
+}
+
+.cancel-btn:hover {
+  color: hsl(223, 47%, 23%);
+}
